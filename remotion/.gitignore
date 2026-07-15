@@ -1,0 +1,7 @@
+node_modules/
+out/
+.remotion/
+# Ignore user-provided media by default; commit sample assets deliberately.
+public/*.mp4
+public/*.mov
+public/*.webm

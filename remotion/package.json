@@ -1,0 +1,23 @@
+{
+  "name": "farter-remotion",
+  "version": "1.0.0",
+  "description": "Programmatic video editing for Farter using Remotion",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "remotion studio",
+    "render:intro": "remotion render Intro out/intro.mp4",
+    "render:captioned": "remotion render CaptionedClip out/captioned.mp4",
+    "render:stitch": "remotion render StitchClips out/stitched.mp4",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.320",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.320"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.6.3"
+  }
+}
